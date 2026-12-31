@@ -3,10 +3,10 @@
   "version": "0.1.0",
   "private": true,
   "scripts": {
-    "dev": "node init && next dev",
-    "build": "node init && prisma generate && next build",
+    "dev": "next dev",
+    "build": "prisma generate && next build",
     "postinstall": "prisma generate",
-    "start": "node init && next start",
+    "start": "next start",
     "lint": "eslint",
     "db:migrate": "prisma migrate dev",
     "db:seed": "prisma db seed",
